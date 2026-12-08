@@ -104,7 +104,7 @@ const handler = createMcpHandler(() => {
 
   server.registerTool('get_flight_status', {
     title: 'Get flight status',
-    description: 'Look up a flight for a GoTravelX-supported carrier using its carrier-prefixed number and local departure date. Supports the carriers listed on flightdata.online/mcp; Delta (DL) is not supported. A valid supported-carrier lookup spends one result set, even if the flight is not found. Unsupported carriers are rejected without a charge.',
+    description: 'Look up a flight for a GoTravelX-supported carrier using its carrier-prefixed number and local departure date. Supports the carriers listed on flightstatus.online/mcp; Delta (DL) is not supported. A valid supported-carrier lookup spends one result set, even if the flight is not found. Unsupported carriers are rejected without a charge.',
     inputSchema: z.strictObject({
       flight: z.string().max(16).regex(/^(?:[A-Z][A-Z0-9]|[0-9][A-Z])\s*0*[1-9][0-9]{0,3}$/i).describe('Carrier-prefixed flight designator, for example UA123, EW7765, or 2F35. A carrier prefix is required.'),
       date: z.iso.date().describe('Local scheduled departure date, YYYY-MM-DD.'),

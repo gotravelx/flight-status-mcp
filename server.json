@@ -8,7 +8,7 @@
     "url": "https://github.com/gotravelx/flight-status-mcp",
     "source": "github"
   },
-  "websiteUrl": "https://flightdata.online/mcp",
+  "websiteUrl": "https://flightstatus.online/mcp",
   "remotes": [
     {
       "type": "streamable-http",
