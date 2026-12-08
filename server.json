@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.gotravelx/flights",
+  "title": "GoTravelX Flights",
+  "description": "Real-time flight status lookups and GoTravelX account profile/balance for supported carriers.",
+  "version": "0.2.0",
+  "repository": {
+    "url": "https://github.com/gotravelx/flight-info-service",
+    "source": "github",
+    "subfolder": "mcp-united"
+  },
+  "websiteUrl": "https://gotravelx.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://flifo-api.gotravelx.com/mcp",
+      "headers": [
+        {
+          "name": "x-gtx-api-key",
+          "description": "GoTravelX account API key",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

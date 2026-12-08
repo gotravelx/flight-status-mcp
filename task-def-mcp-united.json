@@ -1,0 +1,34 @@
+{
+  "family": "flight-info-mcp-united",
+  "networkMode": "awsvpc",
+  "requiresCompatibilities": ["FARGATE"],
+  "cpu": "256",
+  "memory": "512",
+  "executionRoleArn": "arn:aws:iam::039612881073:role/ecsTaskExecutionRole-flight-info",
+  "containerDefinitions": [
+    {
+      "name": "flight-info-mcp-united",
+      "image": "039612881073.dkr.ecr.us-east-1.amazonaws.com/flight-info-mcp-united:mcp-20261021-1",
+      "essential": true,
+      "portMappings": [{"containerPort": 3000, "protocol": "tcp"}],
+      "environment": [
+        {"name": "HOST", "value": "0.0.0.0"},
+        {"name": "PORT", "value": "3000"},
+        {"name": "MCP_PUBLIC_URL", "value": "https://flifo-api.gotravelx.com/mcp"},
+        {"name": "MCP_ALLOWED_HOSTS", "value": "flifo-api.gotravelx.com"},
+        {"name": "FLIGHT_INFO_BASE_URL", "value": "https://flifo-api.gotravelx.com"}
+      ],
+      "secrets": [
+        {"name": "MCP_INTERNAL_SECRET", "valueFrom": "arn:aws:secretsmanager:us-east-1:039612881073:secret:flight-info/mcp-internal-secret-Q0yZXx"}
+      ],
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "/ecs/flight-info-mcp-united",
+          "awslogs-region": "us-east-1",
+          "awslogs-stream-prefix": "mcp"
+        }
+      }
+    }
+  ]
+}

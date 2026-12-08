@@ -1,0 +1,33 @@
+{
+  "name": "gotravelx-flight-status-mcp",
+  "version": "0.2.0",
+  "description": "MCP server providing real-time flight status lookup for GoTravelX flights",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/idimovski/flight-status-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "flight",
+    "flight-status",
+    "airline",
+    "gotravelx",
+    "model-context-protocol"
+  ],
+  "author": "GoTravelX",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node --check server.mjs && node --check discovery-auth.mjs",
+    "test": "node --test *.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/express": "2.0.2",
+    "@modelcontextprotocol/server": "2.3.1",
+    "express": "5.1.0",
+    "jose": "6.2.12",
+    "zod": "4.6.5"
+  },
+  "engines": { "node": ">=20" }
+}
