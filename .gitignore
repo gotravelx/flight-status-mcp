@@ -41,3 +41,7 @@ coverage/
 # Temporary
 tmp/
 temp/
+key.pem
+
+# Internal build config
+Dockerfile
