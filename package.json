@@ -1,6 +1,6 @@
 {
   "name": "gotravelx-flight-status-mcp",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "MCP server providing real-time flight status lookup for GoTravelX flights",
   "type": "module",
   "repository": {

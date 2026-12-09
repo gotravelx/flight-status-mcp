@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "online.flightdata/flights",
-  "title": "GoTravelX Flights",
+  "name": "online.flightstatus/flights",
+  "title": "GoTravelX Flight Status",
   "description": "Flight status, timing, gates, and routes for 47 carrier codes, plus 30-day history.",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "repository": {
     "url": "https://github.com/gotravelx/flight-status-mcp",
     "source": "github"
