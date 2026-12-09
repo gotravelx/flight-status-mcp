@@ -17,7 +17,7 @@ A Model Context Protocol (MCP) server providing real-time flight status informat
 Look up real-time flight status information.
 
 **Parameters:**
-- `flight_designator` (string, required): Carrier-prefixed flight code (e.g., `UA123`, `EW7765`, `2F35`)
+- `flight_designator` (string, required): Carrier-prefixed flight code (e.g., `UA123`, `LH7240`, `4Y35`)
 - `local_departure_date` (string, required): Local departure date (ISO 8601 format)
 
 **Returns:** Flight status details including current position, delay information, and arrival/departure times.
